@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "project": "MiniatureEMF",
+  "chip": 1,
+  "releases": [
+    {
+      "sw": "0.0.1",
+      "hw": "RevB",
+      "line": "",
+      "file": "DiscoveryTest_0_0_1/MiniatureEMF_RevB_0_0_1.bfw",
+      "size": 471460,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "date": "2026-12-25T06:49:50Z",
+      "signer": "UNSIGNED-TEST",
+      "notes": "TEST ONLY - DO NOT INSTALL. Update notification test. No firmware package is available. Yalnızca bildirim testi. Yüklemeyin.",
+      "withdrawn": false,
+      "factory": "DiscoveryTest_0_0_1/MiniatureEMF_RevB_0_0_1.merged.hex"
+    }
+  ]
+}
