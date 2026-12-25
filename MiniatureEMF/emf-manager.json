@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "project": "MiniatureEMF",
+  "chip": 1,
+  "hw": "RevB",
+  "sw": "0.1",
+  "file": "windows/0.1/RevB-Loader3-6159.hex",
+  "size": 475788,
+  "sha256": "59a6abb0bf6c802b6478a202143ba6d4556d1c8bb2ca46c6c579af971e2e5db3",
+  "notes": "Windows BLE test for Miniature EMF RevB, meter 6159, loader 3. Supports reinstalling firmware 0.1."
+}
