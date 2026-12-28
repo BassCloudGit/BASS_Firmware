@@ -5,7 +5,7 @@
   "hw": "RevB",
   "sw": "0.1",
   "file": "windows/0.1/RevB-Loader4-6159.hex",
-  "size": 476276,
-  "sha256": "3b7928b33f85f0bf2ea78a63e8e2838b7c4a3badb5465d5553b5aa58fc316d90",
-  "notes": "Miniature EMF RevB 0.1 for meter 6159 with Loader 4. Requests 251-byte BLE data length by default in the application and RAM loader. Trace disabled."
+  "size": 478112,
+  "sha256": "28bd77919d640cf4d7c7d9b0b6846345055acca835f899480b57de7f84f339d3",
+  "notes": "Miniature EMF RevB 0.1 for meter 6159 with Loader 4. LCD shows verified update progress, final verification and retry status. BLE data length request: 251 bytes. Trace disabled."
 }
