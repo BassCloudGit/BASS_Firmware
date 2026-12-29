@@ -5,7 +5,7 @@
   "hw": "RevB",
   "sw": "0.1",
   "file": "windows/0.1/RevB-Loader4-6159.hex",
-  "size": 478112,
-  "sha256": "28bd77919d640cf4d7c7d9b0b6846345055acca835f899480b57de7f84f339d3",
-  "notes": "Miniature EMF RevB 0.1 for meter 6159 with Loader 4. LCD shows verified update progress, final verification and retry status. BLE data length request: 251 bytes. Trace disabled."
+  "size": 478992,
+  "sha256": "c70a75a7ca295f318dbe47556c2749795378b22f140bac4523de79818e30a3da",
+  "notes": "Miniature EMF RevB 0.1 for meter 6159 with Loader 4. Automatic backlight now uses ADC2 on PC3, keeping ADC1 dedicated to electrodes A and B during measurement."
 }
