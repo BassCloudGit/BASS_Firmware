@@ -4,8 +4,8 @@
   "chip": 1,
   "hw": "RevB",
   "sw": "0.1",
-  "file": "windows/0.1/MiniatureEMF_RevB_16bit_Loader4_v0.1.hex",
-  "size": 481600,
-  "sha256": "f8add60b8d2208cbfc6c2d76fd23e3e55b51d2f846390fd2e6499a2881196409",
-  "notes": "Miniature EMF RevB 0.1 with Loader 4. The new Live Chart shows the last 60 seconds of flow. On all four live pages, Empty Pipe takes priority and ERR06 stays in diagnostics. Device and BLE diagnostics still report all active faults."
+  "file": "windows/0.1/MiniatureEMF_RevB_16bit_Loader4_v0.1_OTA.hex",
+  "size": 486236,
+  "sha256": "0da72a290a7ff6d4fd8ec346ecadaf7f40bc8dfaac45ddbf537cbffc316b0a10",
+  "notes": "Miniature EMF RevB 16-bit 0.1 OTA for bench testing with EMF Manager. Requires Loader 4 with the 8 KiB recovery boot section and a verified EEPROM backup. The boot section stays unchanged. Keep the meter powered during installation."
 }
