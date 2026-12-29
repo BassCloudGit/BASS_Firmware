@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "project": "InsertionEMF",
+  "chip": 1,
+  "hw": "RevB",
+  "sw": "0.1",
+  "file": "windows/0.1/InsertionEMF_RevB_16bit_Loader4_v0.1.hex",
+  "size": 478048,
+  "sha256": "1e3dbdc333c75c5aa2d6717956af69ed5d10f6dc5ece57272599c32b6343d9fe",
+  "notes": "Insertion EMF RevB 16-bit firmware 0.1 with Loader 4 for EMF Manager bench testing. The loader checks the model before erasing Flash and shows update progress on the LCD. Devices running Loader 1 require a one-time ST-Link installation."
+}
