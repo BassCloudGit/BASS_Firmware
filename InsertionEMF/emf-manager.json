@@ -4,8 +4,8 @@
   "chip": 1,
   "hw": "RevB",
   "sw": "0.1",
-  "file": "windows/0.1/InsertionEMF_RevB_16bit_Loader4_v0.1_OTA.hex",
-  "size": 482444,
-  "sha256": "f42adaa0b1f7ad18ae386e490d387240ac88b80f33282855b2899748612b172c",
-  "notes": "Insertion EMF RevB 16-bit 0.1 OTA for bench testing with EMF Manager. Requires Loader 4 with the 8 KiB recovery boot section and a verified EEPROM backup. The boot section stays unchanged. Keep the meter powered during installation."
+  "file": "windows/0.1/InsertionEMF_RevB_16bit_Loader4_v0.1_BackupV3_OTA.hex",
+  "size": 482548,
+  "sha256": "3b9c45b6da1c0bcfc7a8c2b793923b45b46d64f7436fbe36264225e322fd26b9",
+  "notes": "Insertion EMF RevB 0.1 OTA for Loader 4. Requires the V3 recovery boot installed via ST-Link and a verified V3 EEPROM backup after Factory Save. OTA leaves boot unchanged. Power-loss recovery tested on Insertion 0086. Keep power on during installation."
 }
